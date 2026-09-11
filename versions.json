@@ -1,5 +1,15 @@
 [
   {
+    "version": "1.7.5-preview",
+    "channel": "beta",
+    "date": "2026-09-11",
+    "asset": "MediaDownloaderSetup1.7.5.exe",
+    "url": "https://github.com/smithmediaindustriesinc-code/Media-Downloader-Releases/releases/download/v1.7.5-preview/MediaDownloaderSetup1.7.5.exe",
+    "sha256": "db0c1e18eab3121ca03ca1804cd3513a34041c589d3f482c407c08e44b431af4",
+    "notes": "1.7.5 - PRE-RELEASE (beta). Concurrent batch downloads, a faster boot, and light-mode fixes. Please test before it's promoted to stable.",
+    "beta_variant_url": "https://github.com/smithmediaindustriesinc-code/Media-Downloader-Releases/releases/download/v1.7.5-preview/MediaDownloaderSetup1.7.5-beta.exe"
+  },
+  {
     "version": "1.7.4-preview",
     "channel": "beta",
     "date": "2026-09-01",
