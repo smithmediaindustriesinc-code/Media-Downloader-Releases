@@ -1,5 +1,15 @@
 [
   {
+    "version": "1.8.0",
+    "channel": "stable",
+    "date": "2026-12-11",
+    "asset": "MediaDownloaderSetup1.8.0.exe",
+    "url": "https://github.com/smithmediaindustriesinc-code/Media-Downloader-Releases/releases/download/v1.8.0/MediaDownloaderSetup1.8.0.exe",
+    "sha256": "db04b31423a7e7c837eeb3a3b9f48d28af4cb901c8be7681988b5d17ce2e0b8f",
+    "notes": "1.8.0. A rebuilt, much faster interface, plus a fix for a file-deletion bug.",
+    "beta_variant_url": "https://github.com/smithmediaindustriesinc-code/Media-Downloader-Releases/releases/download/v1.8.0/MediaDownloaderSetup1.8.0-beta.exe"
+  },
+  {
     "version": "1.7.5",
     "channel": "stable",
     "date": "2026-09-11",
