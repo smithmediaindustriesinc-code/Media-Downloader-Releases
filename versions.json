@@ -1,13 +1,13 @@
 [
   {
-    "version": "1.8.1-preview",
-    "channel": "beta",
+    "version": "1.8.1",
+    "channel": "stable",
     "date": "2026-12-12",
     "asset": "MediaDownloaderSetup1.8.1.exe",
-    "url": "https://github.com/smithmediaindustriesinc-code/Media-Downloader-Releases/releases/download/v1.8.1-preview/MediaDownloaderSetup1.8.1.exe",
-    "sha256": "f23759513014ee6811e0aa4c3ed1694311209ad1a1eb3de5a05cfc95be43fd33",
-    "notes": "1.8.1 (pre-release). Rename items in the Batch Queue, and simpler wording across the new interface.",
-    "beta_variant_url": "https://github.com/smithmediaindustriesinc-code/Media-Downloader-Releases/releases/download/v1.8.1-preview/MediaDownloaderSetup1.8.1-beta.exe"
+    "url": "https://github.com/smithmediaindustriesinc-code/Media-Downloader-Releases/releases/download/v1.8.1/MediaDownloaderSetup1.8.1.exe",
+    "sha256": "164777aa901ce0998a915e344f9fe44d949575f6c36c1e3c72e617c6aa884ead",
+    "notes": "\ufeff1.8.1. Rename items in the Batch Queue, and simpler wording across the new interface.",
+    "beta_variant_url": "https://github.com/smithmediaindustriesinc-code/Media-Downloader-Releases/releases/download/v1.8.1/MediaDownloaderSetup1.8.1-beta.exe"
   },
   {
     "version": "1.8.0",
